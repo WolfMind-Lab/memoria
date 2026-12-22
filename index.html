@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f3eee5"><meta name="description" content="Il tuo archivio personale di viaggi, esperienze e ricordi."><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>MEMORIA — La mia storia</title>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="brandmark">M</div><div><div class="brandname">MEMORIA</div><div class="tagline">La mia storia, un ricordo alla volta.</div></div></div><button id="addTop" class="primary small">＋ Nuovo ricordo</button></header>
+<div class="shell">
+<aside class="sidebar"><div class="side-label">IL TUO ARCHIVIO</div><button class="nav active" data-view="home">⌂ <span>Panoramica</span></button><button class="nav" data-view="timeline">◷ <span>La mia storia</span></button><button class="nav" data-view="trips">⌁ <span>Viaggi e luoghi</span></button><button class="nav" data-view="calendar">▦ <span>Calendario</span></button><button class="nav" data-view="people">♧ <span>Persone</span></button><button class="nav" data-view="gallery">▧ <span>Galleria</span></button><div class="side-label space">STRUMENTI</div><button class="nav" data-view="backup">⇧ <span>Backup e archivio</span></button><div class="sidebar-note">I tuoi ricordi restano su questo dispositivo finché non esporti un backup.</div></aside>
+<main id="main" class="main" aria-live="polite"></main>
+</div>
+<dialog id="entryDialog"><form id="entryForm" method="dialog"><div class="dialog-head"><div><div class="eyebrow">IL TUO ARCHIVIO</div><h2 id="dialogTitle">Aggiungi un ricordo</h2></div><button type="button" class="iconbtn" id="closeDialog">×</button></div><input type="hidden" id="entryId"><div class="formgrid"><label class="wide">Titolo<input id="title" required maxlength="100" placeholder="Es. Una giornata speciale"></label><label>Data<input id="date" type="date" required></label><label>Categoria<select id="category"><option>Viaggio</option><option>Gita</option><option>Concerto</option><option>Evento</option><option>Compleanno</option><option>Famiglia</option><option>Amicizia</option><option>Cinema</option><option>Esperienza</option><option>Ricorrenza</option><option>Personale</option><option>Altro</option></select></label><label>Luogo<input id="place" placeholder="Città o località"></label><label>Compagnia<input id="peopleInput" placeholder="Persone, separate da virgole"></label><label class="wide">Descrizione<textarea id="notes" rows="4" placeholder="Racconta cosa è successo, cosa ricordi..."></textarea></label><label class="wide">Fotografie<input id="photos" type="file" accept="image/*" multiple></label></div><div id="photoPreview" class="photo-preview"></div><div class="dialog-actions"><button type="button" class="ghost" id="cancelDialog">Annulla</button><button class="primary" type="submit">Salva ricordo</button></div></form></dialog>
+<input id="importFile" type="file" accept="application/json,.json" hidden>
+<script src="app.js"></script>
+</body></html>
